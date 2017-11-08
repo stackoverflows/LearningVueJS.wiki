@@ -1,10 +1,13 @@
 
-Need root div
+Need root div around all the content you want to interact with Vue
 ~~~
+<body>
 <div id = "root">
  // .. Rest of content
 
 </div>
+// .. usually JS imports go here
+</body>
 ~~~
 
 Then you need to define root Vue object:
